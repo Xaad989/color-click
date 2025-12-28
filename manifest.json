@@ -1,0 +1,26 @@
+{
+  "manifest_version": 3,
+  "name": "Color Click - Live Color Editor",
+  "version": "1.0.0",
+  "description": "Click any element on a webpage and change its colors live, including hover states",
+  "permissions": [
+    "activeTab",
+    "scripting"
+  ],
+  "action": {
+    "default_title": "Color Click",
+    "default_icon": {
+      "16": "icons/icon16.png",
+      "48": "icons/icon48.png",
+      "128": "icons/icon128.png"
+    }
+  },
+  "background": {
+    "service_worker": "background.js"
+  },
+  "icons": {
+    "16": "icons/icon16.png",
+    "48": "icons/icon48.png",
+    "128": "icons/icon128.png"
+  }
+}
